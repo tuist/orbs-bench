@@ -1,0 +1,6 @@
+machine nproc=4 mem_kb=16399960 cpu=AMD EPYC cgroup=1 mem_max=8589934592 date=2026-12-11T10:19:54Z
+gcc 13.3.0 make 4.3
+RESULT clone 1.2 rc=0
+RESULT build 22.4 rc=0
+RESULT check 0.0 rc=0
+TOTAL 23.6
