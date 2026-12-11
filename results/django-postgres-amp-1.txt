@@ -1,0 +1,4 @@
+machine nproc=4 mem_kb=8147580 cpu=Intel(R) Xeon(R) Processor @ 2.60GHz cgroup=0 mem_max=none date=2026-12-11T12:06:00Z
+server_version=17.12 fsync=on synchronous_commit=on shared_buffers=128MB python=3.13.5
+RESULT tests_postgres 18.4 rc=0
+RESULT tests_sqlite 8.4 rc=0
