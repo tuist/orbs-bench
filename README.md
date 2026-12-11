@@ -26,7 +26,7 @@ Measured on 2026-12-11. Times include the clone.
 
 Without the 4 CPU cap, as a thread on Tuist's `linux-medium` type runs, `redis` took 22.1 s (22.1, 22.7, 22.1), 2.2× faster than Amp. Its build uses 4 jobs, so only the link step uses the extra cores.
 
-Cost of one run at each side's hourly price: `redis` $0.0044 on Amp ($0.0055 with its per-minute billing) and $0.0016 on the Tuist orb; `gradle-plugin` $0.0099 on Amp ($0.011) and $0.0045 on the Tuist orb.
+Cost of one run at each side's hourly price: `redis` $0.0044 on Amp ($0.0055 with its per-minute billing) and $0.0016 on the Tuist orb (metered by the millisecond); `gradle-plugin` $0.0099 on Amp ($0.011) and $0.0045 on the Tuist orb.
 
 The side-by-side video is a separate recorded run on each side: 104.1 s on Amp and 61.5 s on Tuist.
 

@@ -64,7 +64,7 @@ Every cold run starts from an empty Gradle home, Bazel output base and caches, o
 
 ## Price at each size
 
-Tuist: $0.048 per vCPU-hour and $0.006 per GiB-hour, billed per 30 s on max(used, guaranteed) CPU, with 1 vCPU guaranteed per 4 GiB. Amp: [ampcode.com/docs/orbs](https://ampcode.com/docs/orbs). On Amp Enterprise workspaces, Amp also charges for self-hosted orbs, so there a Tuist orb costs both bills.
+Tuist: $0.048 per vCPU-hour and $0.006 per GiB-hour, metered by the millisecond on max(used, guaranteed) CPU, from usage reports about every 30 s, with 1 vCPU guaranteed per 4 GiB. Amp: [ampcode.com/docs/orbs](https://ampcode.com/docs/orbs). On Amp Enterprise workspaces, Amp also charges for self-hosted orbs, so there a Tuist orb costs both bills.
 
 | Size | Shape | Amp built-in | Tuist idle | Tuist with the shape's vCPUs busy |
 | --- | --- | --- | --- | --- |
