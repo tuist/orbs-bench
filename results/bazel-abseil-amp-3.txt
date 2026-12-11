@@ -1,0 +1,4 @@
+machine nproc=4 mem_kb=8147580 cpu=Intel(R) Xeon(R) Processor @ 2.60GHz cgroup=0 mem_max=none date=2026-12-11T10:03:02Z
+RESULT clone 1.0 rc=0
+RESULT build 279.6 rc=0
+TOTAL 280.6
