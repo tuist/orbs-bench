@@ -50,7 +50,7 @@ Each cell is the median of three runs; every run's output is in [`results/`](res
 - **One machine per side.** Each side ran on one orb, on one day. Results on other hosts can differ; rerun the scripts to check.
 - **Different system compilers.** Each orb builds Redis with its own gcc: 14.2 on Amp, 13.3 on Tuist. That is what an agent gets on each, but part of the Redis gap could come from the compiler version; this was not isolated.
 - **The Tuist runs varied more.** Its three Gradle runs spread from 60 s to 79 s, while Amp's stayed within 5 s. The medians are reported as measured.
-- **The gap differs by day.** In a broader round on 2026-12-07 (below), the same builds were 2.1–2.7× faster on the Tuist orb. Both sides ran faster or slower on different days, so this README compares only runs from the same day.
+- **The gap differs by day.** In a broader round on 2026-12-07 (below), the same builds were 2.1–2.7× faster on the Tuist orb. Since 2026-12-08, Tuist's hosts give each CI runner whole physical cores, even while it waits idle, so sandboxes share the remaining threads; on a crowded host a sandbox core runs about 45% slower. That explains why the Tuist runs here are slower and noisier than on 2026-12-07. This README compares only runs from the same day and reports them as measured.
 
 A broader comparison (runnersbench, disk, memory, server compile, pricing at every size) is in [`docs/full-comparison.md`](docs/full-comparison.md).
 
