@@ -1,0 +1,4 @@
+machine nproc=4 mem_kb=16399960 cpu=AMD EPYC cgroup=1 mem_max=8589934592 date=2026-12-11T12:04:13Z
+server_version=17.12 fsync=on synchronous_commit=on shared_buffers=128MB python=3.12.3
+RESULT tests_postgres 13.5 rc=0
+RESULT tests_sqlite 6.9 rc=0
