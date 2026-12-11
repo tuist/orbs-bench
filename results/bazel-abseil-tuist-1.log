@@ -1,0 +1,216 @@
+machine nproc=4 mem_kb=16399960 cpu=AMD EPYC cgroup=1 mem_max=8589934592 date=2026-12-11T09:25:21Z
+
+[1;36m$ git clone -q --depth 1 --branch 20250814.1 https://github.com/abseil/abseil-cpp /workspace/amp/obw/abseil[0m
+Note: switching to 'd38452e1ee03523a208362186fd42248ff2609f6'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+[1;32mRESULT clone 1.0s rc=0[0m
+
+[1;36m$ /workspace/amp/obw/bazelisk build --disk_cache=/workspace/amp/obw/bzcache --repository_cache=/workspace/amp/obw/bzrepo --curses=no //absl/...[0m
+Starting local Bazel server (8.4.2) and connecting to it...
+INFO: Invocation ID: 02441325-db78-4e84-bb31-38f37fa2c514
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+WARNING: /workspace/amp/obw/abseil/absl/types/BUILD.bazel:48:11: target '//absl/types:bad_any_cast' is deprecated: bad_any_cast dependency is empty can be removed
+WARNING: /workspace/amp/obw/abseil/absl/types/BUILD.bazel:107:11: target '//absl/types:bad_optional_access' is deprecated: bad_optional_access dependency is empty can be removed
+WARNING: /workspace/amp/obw/abseil/absl/types/BUILD.bazel:123:11: target '//absl/types:bad_variant_access' is deprecated: bad_variant_access dependency is empty can be removed
+Analyzing: 519 targets (25 packages loaded)
+Analyzing: 519 targets (25 packages loaded, 0 targets configured)
+Analyzing: 519 targets (25 packages loaded, 0 targets configured)
+
+Analyzing: 519 targets (74 packages loaded, 619 targets configured)
+[1 / 1] no actions running
+Analyzing: 519 targets (94 packages loaded, 1189 targets configured)
+[1 / 1] no actions running
+Analyzing: 519 targets (101 packages loaded, 2324 targets configured)
+[2 / 27] Compiling absl/strings/internal/pow10_helper.h; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+Analyzing: 519 targets (101 packages loaded, 2606 targets configured)
+[9 / 27] Compiling googlemock/src/gmock-cardinalities.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+INFO: Analyzed 519 targets (101 packages loaded, 2630 targets configured).
+[429 / 1,367] Compiling googlemock/src/gmock-spec-builders.cc; 1s disk-cache, linux-sandbox ... (3 actions, 1 running)
+[650 / 1,741] Compiling googlemock/src/gmock_main.cc; 0s disk-cache, linux-sandbox ... (4 actions running)
+[674 / 1,741] Compiling absl/memory/memory_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[703 / 1,741] Compiling absl/base/internal/atomic_hook_test.cc; 0s disk-cache, linux-sandbox ... (4 actions running)
+[734 / 1,741] Compiling absl/container/internal/common_policy_traits_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[742 / 1,741] Compiling absl/time/internal/cctz/src/time_zone_info.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[760 / 1,741] Compiling absl/base/internal/tracing_strong_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[796 / 1,783] Compiling absl/functional/any_invocable_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[810 / 1,783] Compiling absl/functional/any_invocable_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[835 / 1,783] Compiling absl/functional/any_invocable_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[840 / 1,783] Compiling absl/functional/any_invocable_test.cc; 4s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[849 / 1,793] Compiling absl/functional/any_invocable_test.cc; 5s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,041 / 2,103] Compiling absl/functional/any_invocable_test.cc; 6s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,050 / 2,103] Compiling absl/functional/any_invocable_test.cc; 7s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,057 / 2,103] Compiling absl/functional/any_invocable_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,066 / 2,103] Compiling absl/functional/any_invocable_test.cc; 9s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,076 / 2,103] Compiling absl/functional/any_invocable_test.cc; 10s disk-cache, linux-sandbox ... (4 actions running)
+[1,090 / 2,103] Compiling absl/functional/any_invocable_test.cc; 11s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,106 / 2,103] Compiling absl/functional/any_invocable_test.cc; 12s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,116 / 2,103] Compiling absl/functional/any_invocable_test.cc; 14s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,120 / 2,103] Compiling absl/functional/any_invocable_test.cc; 15s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,145 / 2,103] Compiling absl/functional/any_invocable_test.cc; 16s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,153 / 2,103] Compiling absl/functional/any_invocable_test.cc; 17s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,167 / 2,103] Compiling absl/functional/any_invocable_test.cc; 18s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,169 / 2,103] Compiling absl/functional/any_invocable_test.cc; 19s disk-cache, linux-sandbox ... (4 actions running)
+[1,180 / 2,103] Compiling absl/functional/any_invocable_test.cc; 20s disk-cache, linux-sandbox ... (4 actions running)
+[1,195 / 2,103] Compiling absl/functional/any_invocable_test.cc; 22s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,216 / 2,103] Compiling absl/functional/any_invocable_test.cc; 23s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,227 / 2,103] Compiling absl/functional/any_invocable_test.cc; 24s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,239 / 2,103] Compiling absl/functional/any_invocable_test.cc; 25s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,248 / 2,103] Compiling absl/functional/any_invocable_test.cc; 26s disk-cache, linux-sandbox ... (4 actions running)
+[1,259 / 2,103] Compiling absl/functional/any_invocable_test.cc; 27s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,271 / 2,103] Compiling absl/functional/any_invocable_test.cc; 29s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,275 / 2,103] Compiling absl/functional/any_invocable_test.cc; 30s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,283 / 2,103] Compiling absl/functional/any_invocable_test.cc; 31s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,289 / 2,103] Compiling absl/synchronization/blocking_counter_test.cc; 0s disk-cache, linux-sandbox ... (4 actions running)
+[1,300 / 2,103] Compiling absl/random/benchmarks.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,314 / 2,103] Compiling absl/synchronization/internal/waiter_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,326 / 2,103] Compiling absl/base/spinlock_test_common.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,338 / 2,103] Compiling absl/strings/substitute_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,345 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+[1,358 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,368 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,377 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 4s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,390 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 5s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,404 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 6s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,420 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 7s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,430 / 2,103] Compiling absl/container/inlined_vector_exception_safety_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,447 / 2,103] Compiling absl/algorithm/container_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,460 / 2,103] Compiling absl/algorithm/container_test.cc; 2s disk-cache, linux-sandbox ... (4 actions running)
+[1,466 / 2,103] Compiling absl/algorithm/container_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,471 / 2,103] Compiling absl/strings/numbers_benchmark.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,484 / 2,103] Compiling absl/container/internal/unordered_set_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,490 / 2,103] Compiling absl/container/internal/unordered_set_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,503 / 2,103] Compiling absl/container/internal/unordered_set_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,516 / 2,103] Compiling absl/log/scoped_mock_log.h; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,532 / 2,103] Compiling absl/flags/usage_config_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,546 / 2,103] Compiling absl/log/internal/test_matchers.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,561 / 2,103] Compiling absl/strings/internal/resize_uninitialized_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,577 / 2,103] Compiling absl/strings/internal/str_format/parser_test.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+[1,616 / 2,103] Compiling absl/strings/internal/str_format/arg_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,639 / 2,103] Compiling absl/container/internal/node_slot_policy_test.cc; 0s disk-cache, linux-sandbox ... (3 actions, 2 running)
+[1,649 / 2,103] Compiling absl/random/generators_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,659 / 2,103] Compiling absl/container/fixed_array_exception_safety_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,667 / 2,103] Compiling absl/flags/marshalling_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,677 / 2,103] Compiling absl/flags/marshalling_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,683 / 2,103] Compiling absl/container/fixed_array_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,684 / 2,103] Compiling absl/container/fixed_array_test.cc; 4s disk-cache, linux-sandbox ... (4 actions running)
+[1,688 / 2,103] Compiling absl/time/time_test.cc; 3s disk-cache, linux-sandbox ... (4 actions running)
+[1,698 / 2,103] Compiling absl/time/duration_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,705 / 2,103] Compiling absl/time/civil_time_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,710 / 2,103] Compiling absl/time/civil_time_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,713 / 2,103] Compiling absl/time/civil_time_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,721 / 2,103] Compiling absl/crc/crc32c_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,723 / 2,103] Compiling absl/strings/numbers_test.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+[1,726 / 2,103] Compiling absl/strings/numbers_test.cc; 2s disk-cache, linux-sandbox ... (4 actions running)
+[1,734 / 2,103] Compiling absl/strings/str_format_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,744 / 2,103] Compiling absl/container/internal/raw_hash_set_allocator_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,749 / 2,103] Compiling absl/container/internal/raw_hash_set_allocator_test.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+[1,755 / 2,103] Compiling absl/log/scoped_mock_log_test.cc; 0s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,760 / 2,103] Compiling absl/base/exception_safety_testing_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,761 / 2,103] Compiling absl/numeric/int128_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,765 / 2,103] Compiling absl/container/node_hash_set_test.cc; 2s disk-cache, linux-sandbox ... (4 actions running)
+[1,766 / 2,103] Compiling absl/container/node_hash_set_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,770 / 2,103] Compiling absl/container/node_hash_set_test.cc; 5s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,771 / 2,103] Compiling absl/container/node_hash_set_test.cc; 6s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,774 / 2,103] Compiling absl/container/node_hash_set_test.cc; 7s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,776 / 2,103] Compiling absl/random/log_uniform_int_distribution_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,781 / 2,103] Compiling absl/base/internal/low_level_alloc_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,787 / 2,103] Compiling absl/container/node_hash_map_test.cc; 0s disk-cache, linux-sandbox ... (4 actions running)
+[1,796 / 2,103] Compiling absl/container/node_hash_map_test.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+[1,805 / 2,103] Compiling absl/container/node_hash_map_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,810 / 2,103] Compiling absl/container/node_hash_map_test.cc; 4s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,815 / 2,103] Compiling absl/container/node_hash_map_test.cc; 5s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,821 / 2,103] Compiling absl/container/node_hash_map_test.cc; 6s disk-cache, linux-sandbox ... (4 actions running)
+[1,824 / 2,103] Compiling absl/strings/internal/str_format/convert_test.cc; 1s disk-cache, linux-sandbox ... (4 actions running)
+[1,826 / 2,103] Compiling absl/strings/internal/str_format/convert_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,829 / 2,103] Compiling absl/random/mocking_bit_gen_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,831 / 2,103] Compiling absl/random/mocking_bit_gen_test.cc; 4s disk-cache, linux-sandbox ... (4 actions running)
+[1,833 / 2,103] Compiling absl/random/mocking_bit_gen_test.cc; 5s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,839 / 2,103] Compiling absl/strings/internal/cord_rep_btree_test.cc; 4s disk-cache, linux-sandbox ... (4 actions, 3 running)
+INFO: From Compiling absl/debugging/symbolize_test.cc:
+/tmp/ccqkcrnE.s: Assembler messages:
+/tmp/ccqkcrnE.s:2041: Warning: ignoring changed section attributes for .text
+[1,843 / 2,103] Compiling absl/random/mock_distributions_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,844 / 2,103] Compiling absl/random/mock_distributions_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,848 / 2,103] Compiling absl/random/mock_distributions_test.cc; 4s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,855 / 2,103] Compiling absl/random/mock_distributions_test.cc; 5s disk-cache, linux-sandbox ... (4 actions running)
+[1,862 / 2,103] Compiling absl/strings/cord_analysis.h; 0s disk-cache, linux-sandbox ... (4 actions running)
+[1,866 / 2,103] Compiling absl/strings/str_split_test.cc; 1s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,871 / 2,103] Compiling absl/strings/str_split_test.cc; 2s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,882 / 2,103] Compiling absl/strings/str_split_test.cc; 3s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,885 / 2,103] Compiling absl/strings/str_split_test.cc; 4s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,897 / 2,103] Compiling absl/strings/str_split_test.cc; 5s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,897 / 2,103] Compiling absl/strings/str_split_test.cc; 7s disk-cache, linux-sandbox ... (4 actions running)
+[1,899 / 2,103] Compiling absl/strings/str_split_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,901 / 2,103] Compiling absl/strings/str_split_test.cc; 9s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,906 / 2,103] Compiling absl/container/inlined_vector_test.cc; 5s disk-cache, linux-sandbox ... (4 actions running)
+[1,908 / 2,103] Compiling absl/container/inlined_vector_test.cc; 6s disk-cache, linux-sandbox ... (4 actions running)
+[1,909 / 2,103] Compiling absl/container/inlined_vector_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,911 / 2,103] Compiling absl/hash/hash_instantiated_test.cc; 5s disk-cache, linux-sandbox ... (4 actions running)
+[1,914 / 2,103] Compiling absl/hash/hash_instantiated_test.cc; 6s disk-cache, linux-sandbox ... (4 actions running)
+[1,917 / 2,103] Compiling absl/hash/hash_instantiated_test.cc; 7s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,919 / 2,103] Compiling absl/hash/hash_instantiated_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,921 / 2,103] Compiling absl/hash/hash_instantiated_test.cc; 9s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,923 / 2,103] Compiling absl/status/statusor_test.cc; 7s disk-cache, linux-sandbox ... (4 actions running)
+[1,925 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 3s disk-cache, linux-sandbox ... (4 actions running)
+[1,930 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 4s disk-cache, linux-sandbox ... (4 actions running)
+[1,934 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 5s disk-cache, linux-sandbox ... (4 actions running)
+[1,940 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 7s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,943 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,948 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 9s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,954 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 10s disk-cache, linux-sandbox ... (4 actions running)
+[1,957 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 11s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,966 / 2,103] Compiling absl/container/flat_hash_map_test.cc; 12s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,968 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 4s disk-cache, linux-sandbox ... (4 actions running)
+[1,971 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 5s disk-cache, linux-sandbox ... (4 actions running)
+[1,974 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 6s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,976 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 7s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,977 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 8s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,981 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 10s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[1,990 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 11s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,001 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 12s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,028 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 13s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,043 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 14s disk-cache, linux-sandbox ... (4 actions running)
+[2,047 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 15s disk-cache, linux-sandbox ... (4 actions running)
+[2,056 / 2,103] Compiling absl/container/internal/raw_hash_set_test.cc; 16s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,068 / 2,103] Compiling absl/flags/flag_benchmark.cc; 15s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,075 / 2,103] Compiling absl/flags/flag_benchmark.cc; 16s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,083 / 2,103] Compiling absl/flags/flag_benchmark.cc; 17s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,089 / 2,103] Compiling absl/flags/flag_benchmark.cc; 18s disk-cache, linux-sandbox ... (4 actions running)
+[2,090 / 2,103] Compiling absl/flags/flag_benchmark.cc; 20s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,091 / 2,103] Compiling absl/flags/flag_benchmark.cc; 21s disk-cache, linux-sandbox ... (4 actions running)
+[2,093 / 2,103] Compiling absl/flags/flag_benchmark.cc; 22s disk-cache, linux-sandbox ... (4 actions running)
+[2,095 / 2,103] Compiling absl/flags/flag_benchmark.cc; 24s disk-cache, linux-sandbox ... (4 actions running)
+[2,096 / 2,103] Compiling absl/flags/flag_benchmark.cc; 26s disk-cache, linux-sandbox ... (4 actions, 3 running)
+[2,097 / 2,103] Compiling absl/flags/flag_benchmark.cc; 28s disk-cache, linux-sandbox ... (3 actions running)
+[2,098 / 2,103] Compiling absl/container/btree_test.cc; 13s disk-cache, linux-sandbox ... (3 actions, 2 running)
+[2,099 / 2,103] Compiling absl/container/btree_test.cc; 15s disk-cache, linux-sandbox ... (2 actions running)
+[2,100 / 2,103] Compiling absl/container/btree_test.cc; 18s disk-cache, linux-sandbox ... (2 actions, 1 running)
+[2,101 / 2,103] Compiling absl/container/btree_test.cc; 19s disk-cache, linux-sandbox
+[2,102 / 2,103] [Prepa] Linking absl/container/btree_test
+INFO: Found 519 targets...
+INFO: Elapsed time: 206.628s, Critical Path: 32.11s
+INFO: 2103 processes: 920 internal, 1183 linux-sandbox.
+INFO: Build completed successfully, 2103 total actions
+[1;32mRESULT build 206.7s rc=0[0m
+[1;33mTOTAL 207.8s[0m

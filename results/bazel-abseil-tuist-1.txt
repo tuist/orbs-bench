@@ -1,0 +1,4 @@
+machine nproc=4 mem_kb=16399960 cpu=AMD EPYC cgroup=1 mem_max=8589934592 date=2026-12-11T09:25:21Z
+RESULT clone 1.0 rc=0
+RESULT build 206.7 rc=0
+TOTAL 207.8

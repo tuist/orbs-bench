@@ -1,0 +1,73 @@
+machine nproc=4 mem_kb=16399960 cpu=AMD EPYC cgroup=1 mem_max=8589934592 date=2026-12-11T09:28:51Z
+
+[1;36m$ clone[0m
+[1;32mRESULT clone 1.4s rc=0[0m
+
+[1;36m$ ./gradlew assemble --no-build-cache --no-configuration-cache --console=plain[0m
+Fetching distribution.
+Downloading https://services.gradle.org/distributions/gradle-9.9.3-bin.zip
+............10%.............20%.............30%.............40%.............50%.............60%.............70%............80%.............90%.............100%
+
+Welcome to Gradle 9.9.3!
+
+Here are the highlights of this release:
+ - Performance improvements for Kotlin DSL compilation
+ - Test filtering for non-method JUnit Platform tests
+ - Wrapper settings preserved on upgrade
+ - Predefined groups in the Problems API
+
+For more details see https://docs.gradle.org/9.9.3/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+Tuist: Remote build cache configured for (from tuist.toml)
+Tuist: Coverage-based test selection configured
+Tuist: Build insights configured for (from tuist.toml)
+Tuist: Test insights configured for (from tuist.toml)
+Tuist: Code coverage configured
+w: file:///workspace/amp/obw/tuist/gradle/build.gradle.kts:45:36: 'fun provideDelegate(thisRef: Any?, property: KProperty<*>): ExistingDomainObjectDelegate<SourceSet>' is deprecated. Use 'val element = create(name)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///workspace/amp/obw/tuist/gradle/build.gradle.kts:45:36: 'val <T : Any> NamedDomainObjectContainer<T>.creating: NamedDomainObjectContainerCreatingDelegateProvider<T>' is deprecated. Use 'val element = create(name)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///workspace/amp/obw/tuist/gradle/build.gradle.kts:45:36: 'fun <T> ExistingDomainObjectDelegate<out T>.getValue(receiver: Any?, property: KProperty<*>): T' is deprecated. Use the named() API instead. See the Gradle 9.6 upgrading guide.
+> Task :checkKotlinCompilerVersion
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :compileCoverageListenerKotlin NO-SOURCE
+> Task :compileCoverageListenerJava
+> Task :processCoverageListenerResources
+> Task :coverageListenerClasses
+> Task :coverageListenerJar
+> Task :pluginDescriptors
+> Task :processResources
+> Task :sourcesJar
+
+> Task :compileKotlin
+w: file:///workspace/amp/obw/tuist/gradle/src/main/kotlin/dev/tuist/gradle/TomlParser.kt:32:67 Type annotation class 'org.checkerframework.checker.nullness.qual.Nullable' of the inferred type is inaccessible. Check the module classpath for missing or conflicting dependencies. This will become an error in language version 2.4. See https://youtrack.jetbrains.com/issue/KT-80247.
+
+> Task :compileJava NO-SOURCE
+> Task :classes
+> Task :javadoc NO-SOURCE
+> Task :javadocJar
+> Task :jar
+
+> Task :compileTestKotlin
+w: file:///workspace/amp/obw/tuist/gradle/src/test/kotlin/dev/tuist/gradle/ExecutablePreviewTest.kt:68:9 'constructor(p0: File!): ZipFile' is deprecated. Deprecated in Java.
+w: file:///workspace/amp/obw/tuist/gradle/src/test/kotlin/dev/tuist/gradle/TuistBuildCacheTest.kt:598:71 Expression is unused.
+w: file:///workspace/amp/obw/tuist/gradle/src/test/kotlin/dev/tuist/gradle/TuistNativePreviewsFunctionalTest.kt:112:13 'constructor(p0: File!): ZipFile' is deprecated. Deprecated in Java.
+w: file:///workspace/amp/obw/tuist/gradle/src/test/kotlin/dev/tuist/gradle/TuistTestSelectionFunctionalTest.kt:447:15 Redundant call of conversion method.
+
+> Task :compileTestJava
+> Task :shadowJar
+> Task :assemble
+Tuist: Uploading build insights in the background...
+
+[Incubating] Problems report is available at: file:///workspace/amp/obw/tuist/gradle/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 58s
+13 actionable tasks: 13 executed
+Tuist: Failed to send build insights: Not authenticated with Tuist. Run `tuist auth login --url https://tuist.dev` or set the TUIST_TOKEN environment variable. See https://tuist.dev/en/docs/guides/install-gradle-plugin#authenticate
+[1;32mRESULT assemble 59.0s rc=0[0m
+[1;33mTOTAL 60.4s[0m
